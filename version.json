@@ -1,4 +1,4 @@
 {
-  "version": "1.48",
-  "notes": "v1.48: MCX rates showing OFFLINE fixed - mcxlive.org redesigned, rates now read from the site's new embedded FD_FEED data (gold per 10 g, silver per 1 kg). Old table reader kept as fallback."
+  "version": "1.49",
+  "notes": "v1.49: Pending Account window for approval goods with hisab pending, Edit Return weight correction, Attendance month summary on selection, Edit Sale lists all sales of the selected box, and Enter saves the box."
 }
